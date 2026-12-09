@@ -17,17 +17,19 @@ public class Gerencia {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
-    private String emailGerenciador;
+    private String titulo;
+    private String prioridade;
     private String avliadoEmail;
-    private String comentarios;
+    private String descricao;
     private LocalDate dataGerenciação;
 
     public static Gerencia fromDto(GerenciasDto dto) {
         Gerencia jogo = new Gerencia();
-        jogo.setEmailGerenciador(dto.getEmailGerenciador());
+        jogo.setTitulo(dto.getTitulo());
         jogo.setAvliadoEmail(dto.getAvliadoEmail());
-        jogo.setComentarios(dto.getComentarios());
+        jogo.setDescricao(dto.getDescricao());
         jogo.setDataGerenciação(dto.getDataGerenciação());
+        jogo.setPrioridade(dto.getPrioridade());
         return jogo;
     }
 }

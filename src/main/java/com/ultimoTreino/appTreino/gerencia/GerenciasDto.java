@@ -9,10 +9,11 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 public class GerenciasDto {
-    private String emailGerenciador;
+    private String titulo;
     private LocalDate dataGerenciação;
     private String avliadoEmail;
-    private String comentarios;
+    private String descricao;
+    private String prioridade;
 
 
 }
